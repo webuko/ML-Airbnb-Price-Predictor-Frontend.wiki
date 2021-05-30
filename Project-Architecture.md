@@ -25,4 +25,4 @@ Contains the main screen and the flat detail screen.
 
 - `widget`
 
-Contains components that are printed to the screen.
+Contains components that are printed to the screen as the bottom sheets for the filtering and price prediction, as well as the google maps widget.
