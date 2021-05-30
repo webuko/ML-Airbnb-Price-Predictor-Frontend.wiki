@@ -21,7 +21,7 @@ Contains the dart objects that are used within the application.
 
 - `screens`
 
-Contains the main screen and the flat detail screen.
+Contains the home screen and the flat detail screen.
 
 - `widget`
 
