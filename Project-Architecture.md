@@ -8,3 +8,11 @@ Thanks to flutter the frontend supports web-application, iOS and Android.
 The API url that accesses the backend can be changed in the `host.dart` file. Since the docker file provides an easy way to run the application as a web-application, the `http://localhost:5000` is stored by default. 
 
 If you want run the application on a `iOS` or `Android` device, there's a need to deploy the backend and change the host url in the `host.dart`, since localhost can't be accessed through a mobile device. 
+
+
+The source code contains the following folders:
+- api
+Is responsible to fetch the required data from the backend.
+- models
+- screens
+- widget
