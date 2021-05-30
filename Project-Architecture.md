@@ -17,10 +17,12 @@ Is responsible to fetch the required data from the backend.
 
 - `models`
 
-Is responsible to fetch the required data from the backend.
+Contains the dart objects that are used within the application.
 
 - `screens`
 
-Is responsible to fetch the required data from the backend.
+Contains the main screen and the flat detail screen.
 
 - `widget`
+
+Contains components that are printed to the screen.
