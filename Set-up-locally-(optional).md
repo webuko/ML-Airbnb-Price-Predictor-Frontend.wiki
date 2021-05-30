@@ -32,7 +32,7 @@ flutter pub get
 
 
 **Step 4:**
-Befor starting the frontend, make sure that the backend is running. Change the api BASE URL in [host.dart](lib/host.dart) so that it accesses a running backend.
+Befor starting the frontend, make sure that the backend is running. Change the api BASE URL in [host.dart](https://github.com/webuko/frontend/blob/main/lib/host.dart) so that it accesses a running backend.
 
 
 **Step 5:**
