@@ -11,8 +11,16 @@ If you want run the application on a `iOS` or `Android` device, there's a need t
 
 
 The source code contains the following folders:
-- api
+- `api`
+
 Is responsible to fetch the required data from the backend.
-- models
-- screens
-- widget
+
+- `models`
+
+Is responsible to fetch the required data from the backend.
+
+- `screens`
+
+Is responsible to fetch the required data from the backend.
+
+- `widget`
