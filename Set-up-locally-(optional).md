@@ -1,4 +1,10 @@
-#### Get the frontend run without docker!
+```
+It's recommended to use the docker file in the backend to get the application running. 
+However, if you choose to run the frontend independently, here is the guide on how to get it done without Docker.
+```
+* [README backend](https://github.com/webuko/backend/blob/main/README.md)
+
+# Get the frontend run without docker!
 * [Install Visual Studio Code](https://code.visualstudio.com/) 
 
 Inside VsCode, install following extensions:
